@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="gu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Halvad Legacy | Premium Edition</title>
+    <link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Quicksand:wght@300;500;700&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --bg-warm: #fdfaf5; /* Warm Creamy Background */
+            --accent: #8d6e63;   /* Earthy Brown */
+            --text: #2c2c2c;
+            --glass: rgba(255, 255, 255, 0.4);
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+
+        body { 
+            background: var(--bg-warm); 
+            color: var(--text); 
+            font-family: 'Quicksand', sans-serif; 
+            line-height: 1.8;
+        }
+
+        /* Typing Animation Header */
+        header {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            background: radial-gradient(circle at center, #ffffff 0%, var(--bg-warm) 100%);
+        }
+
+        h1 { 
+            font-family: 'Marcellus', serif; 
+            font-size: 4rem; 
+            margin-bottom: 20px; 
+            color: var(--accent);
+        }
+
+        #typing-text {
+            font-size: 1.8rem;
+            color: var(--accent);
+            border-right: 3px solid var(--accent);
+            white-space: nowrap;
+            overflow: hidden;
+            width: 0;
+            animation: caret 0.75s step-end infinite;
+        }
+
+        @keyframes caret {
+            from, to { border-color: transparent }
+            50% { border-color: var(--accent); }
+        }
+
+        /* Navigation */
+        nav {
+            padding: 20px 10%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky; top: 0;
+            background: rgba(253, 250, 245, 0.9);
+            backdrop-filter: blur(10px);
+            z-index: 1000;
+        }
+
+        /* Unique Grid Section */
+        .container { padding: 80px 10%; }
+        
+       /* કાર્ડ્સને એક લાઈનમાં લાવવા માટે */
+.grid {
+    display: flex;
+    justify-content: center;
+    align-items: stretch; /* આનાથી બંને કાર્ડની ઊંચાઈ આપમેળે સરખી થશે */
+    gap: 30px;
+    flex-wrap: wrap;
+    padding: 20px;
+}
+
+/* બંને કાર્ડ માટે કોમન સેટિંગ */
+.sharaneshwar-card, .palace-card {
+    width: 350px; /* બંનેની પહોળાઈ સરખી રાખી છે */
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column; /* લખાણ નીચે ગોઠવવા */
+}
+
+/* શરણેશ્વર મંદિરનો ફોટો - જે તેં કીધું એમ કમ્પ્લીટ છે */
+.sharaneshwar-card img {
+    width: 100%;
+    height: 300px; /* મંદિર માટે પૂરતી ઊંચાઈ */
+    object-fit: cover;
+}
+
+/* રાજમહેલનો ફોટો - આને પણ મંદિર જેટલો જ મોટો કરી દઈએ */
+.palace-card img {
+    width: 100%;
+    height: 300px; /* મંદિરના ફોટા જેટલી જ ઊંચાઈ ✅ */
+    object-fit: cover;
+}
+
+/* લખાણનો ભાગ - જે બંનેમાં સરખો દેખાશે */
+.card-content {
+    padding: 25px;
+    flex-grow: 1; /* આનાથી લખાણ ઓછું હોય તો પણ કાર્ડ સરખું જ રહેશે */
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+}
+
+.card-content h3 {
+    margin-bottom: 15px;
+    font-size: 1.8rem;
+    color: #8d6e63;
+}
+        .place-card:hover { transform: translateY(-15px); }
+
+        .card-content { padding: 30px; }
+        .card-content h3 { font-family: 'Marcellus', serif; font-size: 1.8rem; color: var(--accent); }
+        
+        /* Features List */
+        .features { margin-top: 15px; list-style: none; }
+        .features li { font-size: 0.95rem; margin-bottom: 8px; color: #555; }
+        .features li::before { content: "✦ "; color: var(--accent); }
+
+        /* Emergency Contacts */
+        .emergency {
+            margin-top: 50px;
+            background: var(--accent);
+            color: white;
+            padding: 40px;
+            border-radius: 30px;
+            text-align: center;
+        }
+
+        /* Modern Form */
+        .contact-form { margin-top: 100px; }
+        input, textarea {
+            width: 100%; padding: 15px; margin-bottom: 20px;
+            background: white; border: 1px solid #ddd;
+            border-radius: 10px; font-family: inherit;
+        }
+        
+        
+        .btn {
+            background: var(--accent); color: white;
+            padding: 15px 40px; border: none; border-radius: 50px;
+            cursor: pointer; font-weight: bold; transition: 0.3s;
+        }
+        .btn:hover { letter-spacing: 2px; background: #5d4037; }
+
+        footer { padding: 50px; text-align: center; background: #eee; margin-top: 100px; }
+
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div style="font-family:'Marcellus'; font-size: 1.5rem; font-weight: bold;">HALVAD legacy</div>
+        <div>By Krish Tarbundiya</div>
+    </nav>
+
+    <header>
+        <h1>મારું હળવદ</h1>
+        <div id="typing-text"></div>
+    </header>
+
+    <div class="container">
+        <h2 style="font-family:'Marcellus'; font-size: 2.5rem; text-align: center; margin-bottom: 50px;">ઐતિહાસિક વારસો</h2>
+        
+        <div class="grid">
+            <div class="place-card">
+                <img src="https://image-worker.mindtrip.ai/image-resize/format=webp,w=720/https:/images.mindtrip.ai/attractions/a8ab/4efc/7a89/9159/6adf/ac79/033c/014f" alt="Temple">
+                <div class="card-content">
+                    <h3>શરણેશ્વર મહાદેવ</h3>
+                    <ul class="features">
+                        <li>સામંતસર તળાવના કિનારે અદભૂત નજારો</li>
+                        <li>પ્રાચીન કોતરણી અને આધ્યાત્મિક શાંતિ</li>
+                        <li>મહાશિવરાત્રીનો ભવ્ય લોકમેળો</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="place-card">
+                <img src="https://www.researchgate.net/publication/330017063/figure/fig11/AS:709946169630721@1546275765830/Jhallesvar-Raj-Chandrasinhs-Halvad-palace-on-the-Samantsar-lake-dug-by-minister.png" alt="Palace">
+                <div class="card-content">
+                    <h3>હળવદ રાજમહેલ</h3>
+                    <ul class="features">
+                        <li>રાજવી પરંપરા અને શૌર્યનું પ્રતીક</li>
+                        <li>ઐતિહાસિક સ્થાપત્ય અને ઝરૂખા</li>
+                        <li>ઝાલાવાડનો અમૂલ્ય ઇતિહાસ</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="emergency">
+            <h2>ઇમરજન્સી હેલ્પલાઇન</h2>
+            <div style="display: flex; justify-content: space-around; margin-top: 20px; flex-wrap: wrap; gap: 20px;">
+                <div>📞 પોલીસ: 100 / 02733-222033</div>
+                <div>🚑 એમ્બ્યુલન્સ: 108</div>
+                <div>🚒 ફાયર બ્રિગેડ: 101</div>
+            </div>
+        </div>
+
+        <section class="contact-form">
+            <h2 style="font-family:'Marcellus'; margin-bottom: 30px;">નવી વિગત મોકલો</h2>
+            <form>
+                <input type="text" placeholder="તમારું નામ" required>
+                <input type="tel" placeholder="મોબાઈલ નંબર">
+                <textarea rows="5" placeholder="સ્થળ વિશે માહિતી..."></textarea>
+                <button class="btn">INITIALIZE SUBMIT</button>
+            </form>
+        </section>
+    </div>
+
+    <footer>
+        <p>Created with ☕ and Code by <b>Krish Tarbundiya</b></p>
+        <p>Standard 10 | Future IT CEO | Halvad, Gujarat</p>
+    </footer>
+
+    <script>
+        // typing animation logic
+        const text = "તમે કલ્પના કરો, અમે સર્જન કરીએ છીએ...";
+        let index = 0;
+        const speed = 100;
+        const typingElement = document.getElementById("typing-text");
+
+        function typeWriter() {
+            if (index < text.length) {
+                typingElement.innerHTML += text.charAt(index);
+                index++;
+                typingElement.style.width = "auto";
+                setTimeout(typeWriter, speed);
+            }
+        }
+
+        window.onload = typeWriter;
+    </script>
+</body>
+</html>
